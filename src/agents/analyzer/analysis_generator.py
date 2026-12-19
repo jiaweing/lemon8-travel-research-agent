@@ -123,8 +123,6 @@ _Source: {source_url}_
 [REQUIRED: Create a detailed section for EACH location/activity mentioned in the content]
 
 ## [Location/Activity Name]
-![Representative Image](best_quality_image_url)
-
 **Essential Info:**
 - 📍 Location: [Detailed address + Alternative names if applicable]
 - ⏰ Hours: [Operating hours + Best timing recommendations]
